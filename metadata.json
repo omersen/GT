@@ -1,0 +1,5 @@
+{
+  "name": "Game Theory Classroom",
+  "description": "An interactive Prisoner's Dilemma simulation for the classroom with AI-powered analysis.",
+  "requestFramePermissions": []
+}
